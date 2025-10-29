@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPoint - Home</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul class="nav-esq">
+          <li><a href="clientes.html">Clientes</a></li>
+        </ul>
+
+        <a href="index.html" class="logo-centro">
+          <img src="logo.png" class="logo-nav" alt="PetPoint" />
+        </a>
+
+        <ul class="nav-dir">
+          <li><a href="loja.html">Loja</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="banner-centro">
+      <img src="banner.png" />
+    </div>
+
+    <main class="container">
+      <section class="formulario-cadastro">
+        <h2>Cadastro de Atendimento</h2>
+
+        <form id="form-cadastro">
+          <fieldset>
+            <legend>Dados do Tutor</legend>
+            <div class="form-grupo">
+              <label for="tutor-nome">Nome:</label>
+              <input type="text" id="tutor-nome" required />
+            </div>
+
+            <div class="form-grupo">
+              <label for="tutor-telefone">Telefone:</label>
+              <input type="tel" id="tutor-telefone" required />
+            </div>
+
+            <div class="form-grupo">
+              <label for="tutor-endereco">Endereço:</label>
+              <input type="text" id="tutor-endereco" />
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Dados do Animal</legend>
+            <div class="form-grupo">
+              <label for="animal-nome">Nome:</label>
+              <input type="text" id="animal-nome" required />
+            </div>
+
+            <div class="form-grupo">
+              <label for="animal-idade">Idade:</label>
+              <input type="number" id="animal-idade" />
+            </div>
+
+            <div class="form-grupo">
+              <label for="animal-porte">Porte:</label>
+              <select id="animal-porte">
+                <option value="pequeno">Pequeno</option>
+                <option value="medio">Médio</option>
+                <option value="grande">Grande</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Atendimento</legend>
+            <div class="form-grupo">
+              <label for="data-atendimento">Data:</label>
+              <input type="date" id="data-atendimento" required />
+            </div>
+          </fieldset>
+
+          <button class="btn" type="submit">Salvar Cadastro</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script-index.js"></script>
+  </body>
+</html>

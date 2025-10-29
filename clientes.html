@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetPoint - Clientes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul class="nav-esq">
+          <li><a href="clientes.html">Clientes</a></li>
+        </ul>
+
+        <a href="index.html" class="logo-centro">
+          <img src="logo.png" class="logo-nav" alt="PetPoint" />
+        </a>
+
+        <ul class="nav-dir">
+          <li><a href="loja.html">Loja</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h2>Clientes Cadastrados</h2>
+      <div id="lista-clientes" class="card-container"></div>
+    </main>
+
+    <div id="modal-cliente" class="modal">
+      <div class="modal-conteudo">
+        <button id="modal-fechar" class="modal-fechar">&times;</button>
+        <h3>Detalhes do Atendimento</h3>
+        <div id="modal-detalhes"></div>
+      </div>
+    </div>
+
+    <script src="script-clientes.js"></script>
+  </body>
+</html>
